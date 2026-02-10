@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://b0b0f7flfspvo"]
+
+[ext_resource type="Script" uid="uid://cylvsfgqfdjvo" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://bvvjfudh7v8eg" path="res://Capture d’écran 2026-02-07 150455.jpg" id="2_jix8l"]
+[ext_resource type="FontFile" uid="uid://dol2msw3pu4r4" path="res://airstrike.ttf" id="3_glbon"]
+[ext_resource type="AudioStream" uid="uid://cwy08rtrcukoe" path="res://INFINITY - Epic Futuristic Music Mix  Atmospheric Sci-Fi Music.mp3" id="4_jix8l"]
+[ext_resource type="Script" uid="uid://c7epk0miromrh" path="res://audio_control.gd" id="5_glbon"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nlkkf"]
+texture = ExtResource("2_jix8l")
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_fu7sn"]
+color = Color(0.97070324, 0.95961624, 0.9516212, 1)
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_jix8l"]
+color = Color(0.46296412, 0.5755598, 0.8023768, 1)
+thickness = 6
+
+[node name="MainMenu" type="Control" unique_id=438401914]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 5.0
+offset_right = 8.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fu7sn")
+
+[node name="Panel" type="Panel" parent="." unique_id=540927114]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -6.0
+offset_right = -6.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_nlkkf")
+
+[node name="MainButtons" type="VBoxContainer" parent="." unique_id=785445669]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -322.75
+offset_top = -97.25
+offset_right = 322.75
+offset_bottom = 97.25
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="MainButtons" unique_id=1555004379]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Start Game"
+
+[node name="Button2" type="Button" parent="MainButtons" unique_id=935371863]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Options"
+
+[node name="Button3" type="Button" parent="MainButtons" unique_id=1505505414]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Exit"
+
+[node name="Label" type="Label" parent="." unique_id=1345198428]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -259.0
+offset_top = -247.0
+offset_right = 259.0
+offset_bottom = -133.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0.27744067, 0.2579533, 0.2936573, 0.9843137)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_glbon")
+theme_override_font_sizes/font_size = 131
+text = "Sparta"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1081474110]
+stream = ExtResource("4_jix8l")
+autoplay = true
+bus = &"Music"
+
+[node name="Options" type="Panel" parent="." unique_id=230018260]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -345.5
+offset_top = -118.5
+offset_right = 345.5
+offset_bottom = 118.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Options" unique_id=1299597312]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 49.5
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="Options" unique_id=1231015694]
+layout_mode = 0
+offset_left = 286.5
+offset_top = 183.5
+offset_right = 415.5
+offset_bottom = 230.5
+theme_override_font_sizes/font_size = 28
+text = "Back"
+
+[node name="Audio control" type="HSlider" parent="Options" unique_id=453830834]
+layout_mode = 0
+offset_left = 222.5
+offset_top = 66.5
+offset_right = 629.5
+offset_bottom = 98.5
+theme_override_styles/slider = SubResource("StyleBoxLine_fu7sn")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_jix8l")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_jix8l")
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("5_glbon")
+audio_bus_audio = "Music"
+
+[node name="Label2" type="Label" parent="Options" unique_id=524280849]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 28.5
+offset_top = 57.5
+offset_right = -512.5
+offset_bottom = 107.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "Audio"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="MainButtons/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="MainButtons/Button2" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="MainButtons/Button3" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Options/Back" to="." method="_on_back_pressed"]
+[connection signal="value_changed" from="Options/Audio control" to="Options/Audio control" method="_on_value_changed"]

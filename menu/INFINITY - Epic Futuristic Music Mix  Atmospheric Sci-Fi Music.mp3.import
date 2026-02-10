@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cwy08rtrcukoe"
+path="res://.godot/imported/INFINITY - Epic Futuristic Music Mix  Atmospheric Sci-Fi Music.mp3-4c63c2d0d31db7cb6b2185492c4e5e1b.mp3str"
+
+[deps]
+
+source_file="res://INFINITY - Epic Futuristic Music Mix  Atmospheric Sci-Fi Music.mp3"
+dest_files=["res://.godot/imported/INFINITY - Epic Futuristic Music Mix  Atmospheric Sci-Fi Music.mp3-4c63c2d0d31db7cb6b2185492c4e5e1b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

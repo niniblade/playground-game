@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://db1j4vgo6xx84"
+path="res://.godot/imported/Head Shake Sound Effect 1 - Sound Effect.mp3-cb8c1b964da412e04562c157855320b2.mp3str"
+
+[deps]
+
+source_file="res://sound effects/Head Shake Sound Effect 1 - Sound Effect.mp3"
+dest_files=["res://.godot/imported/Head Shake Sound Effect 1 - Sound Effect.mp3-cb8c1b964da412e04562c157855320b2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://n813n5oiein5"
+path="res://.godot/imported/Power Down Sound effect - Noise Nexus.mp3-ea08c78a3e5699bb0898eac9dd52c476.mp3str"
+
+[deps]
+
+source_file="res://sound effects/Power Down Sound effect - Noise Nexus.mp3"
+dest_files=["res://.godot/imported/Power Down Sound effect - Noise Nexus.mp3-ea08c78a3e5699bb0898eac9dd52c476.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

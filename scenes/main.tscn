@@ -1,0 +1,388 @@
+[gd_scene format=3 uid="uid://bvee0422rtpu8"]
+
+[ext_resource type="Script" uid="uid://8fe4apvqlboy" path="res://scripts/main.gd" id="1"]
+[ext_resource type="Script" uid="uid://c2031xp81fn81" path="res://scripts/player.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cpw3vuj6tgaxd" path="res://assets/image2.png" id="2_tipki"]
+[ext_resource type="Script" uid="uid://eb5m0cheip5p" path="res://scripts/ai_terminal.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dwf4x126cixiy" path="res://assets/Windows_Screen.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://b7fjq05bu1bcx" path="res://assets/engineer-idle.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://baspyo8nva7vy" path="res://assets/engineer-run.png" id="7"]
+[ext_resource type="FontFile" uid="uid://dh4nks5w57a5p" path="res://assets/retrobyte/RetroByte.ttf" id="8"]
+[ext_resource type="AudioStream" uid="uid://qwh68hwosm17" path="res://sound effects/sd_0.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://bgy048fgleslm" path="res://sound effects/aargh0.ogg" id="10"]
+[ext_resource type="AudioStream" uid="uid://0qb45mkbo3mk" path="res://sound effects/laser_shooting_sfx.wav" id="11"]
+[ext_resource type="AudioStream" uid="uid://cr7l8aumhcel2" path="res://sound effects/Komiku_Filthy.mp3" id="12"]
+[ext_resource type="AudioStream" uid="uid://fq5tcl45kgii" path="res://sound effects/STONE FALLING sound effect - SFX.mp3" id="13"]
+[ext_resource type="AudioStream" uid="uid://db1j4vgo6xx84" path="res://sound effects/Head Shake Sound Effect 1 - Sound Effect.mp3" id="14"]
+[ext_resource type="AudioStream" uid="uid://n813n5oiein5" path="res://sound effects/Power Down Sound effect - Noise Nexus.mp3" id="15"]
+[ext_resource type="AudioStream" uid="uid://cthyem5ke46ia" path="res://sound effects/Danger Escape.ogg" id="16"]
+[ext_resource type="AudioStream" uid="uid://yvwh4yqgtstt" path="res://sound effects/facility_breach_siren.wav" id="17"]
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("6")
+region = Rect2(16, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_2"]
+atlas = ExtResource("6")
+region = Rect2(32, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_3"]
+atlas = ExtResource("6")
+region = Rect2(48, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_4"]
+atlas = ExtResource("6")
+region = Rect2(64, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_5"]
+atlas = ExtResource("6")
+region = Rect2(80, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_6"]
+atlas = ExtResource("6")
+region = Rect2(96, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_7"]
+atlas = ExtResource("6")
+region = Rect2(112, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="idle_8"]
+atlas = ExtResource("6")
+region = Rect2(128, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_0"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_1"]
+atlas = ExtResource("7")
+region = Rect2(16, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_2"]
+atlas = ExtResource("7")
+region = Rect2(32, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_3"]
+atlas = ExtResource("7")
+region = Rect2(48, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_4"]
+atlas = ExtResource("7")
+region = Rect2(64, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_5"]
+atlas = ExtResource("7")
+region = Rect2(80, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_6"]
+atlas = ExtResource("7")
+region = Rect2(96, 0, 16, 28)
+
+[sub_resource type="AtlasTexture" id="run_7"]
+atlas = ExtResource("7")
+region = Rect2(112, 0, 16, 28)
+
+[sub_resource type="SpriteFrames" id="player_frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("run_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("run_7")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[node name="Main" type="Node2D" unique_id=509891103]
+script = ExtResource("1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=154256594]
+position = Vector2(640, 360)
+
+[node name="Background" type="Sprite2D" parent="." unique_id=159132289]
+position = Vector2(641.00006, 360)
+scale = Vector2(1.8770133, 1.6783216)
+texture = ExtResource("2_tipki")
+
+[node name="ScreenSprite" type="Sprite2D" parent="." unique_id=2112413452]
+position = Vector2(632, 268)
+scale = Vector2(0.72, 0.36)
+texture = ExtResource("5")
+
+[node name="Corridor" type="Node2D" parent="." unique_id=773514104]
+
+[node name="Floor" type="ColorRect" parent="Corridor" unique_id=1265343306]
+visible = false
+offset_left = 32.0
+offset_top = 640.0
+offset_right = 1248.0
+offset_bottom = 648.0
+color = Color(0.25, 0.25, 0.35, 1)
+
+[node name="Markers" type="Node2D" parent="Corridor" unique_id=111596949]
+
+[node name="Player" type="Node2D" parent="." unique_id=1430791872]
+position = Vector2(80, 620)
+script = ExtResource("2")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Player" unique_id=460224571]
+position = Vector2(0, -10.000004)
+scale = Vector2(3.5, 3.5)
+sprite_frames = SubResource("player_frames")
+autoplay = "default"
+
+[node name="AITerminal" type="Node2D" parent="." unique_id=1926711067]
+position = Vector2(1198, 640)
+script = ExtResource("3")
+
+[node name="Body" type="ColorRect" parent="AITerminal" unique_id=1142310464]
+offset_left = -20.0
+offset_top = -48.0
+offset_right = 20.0
+offset_bottom = 12.0
+color = Color(0.118, 0.118, 0.18, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Screen" type="ColorRect" parent="AITerminal" unique_id=1671216624]
+offset_left = -15.0
+offset_top = -42.0
+offset_right = 15.0
+offset_bottom = -20.0
+color = Color(0.059, 0.09, 0.165, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Eye" type="ColorRect" parent="AITerminal" unique_id=1213774398]
+offset_left = -6.0
+offset_top = -36.0
+offset_right = 6.0
+offset_bottom = -24.0
+color = Color(0.133, 0.773, 0.369, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=832415631]
+
+[node name="QuestionPanel" type="PanelContainer" parent="UI" unique_id=1359567989]
+offset_left = 322.0
+offset_top = 164.0
+offset_right = 944.0
+offset_bottom = 373.0
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="UI/QuestionPanel" unique_id=1602846222]
+layout_direction = 1
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+
+[node name="QuestionLabel" type="Label" parent="UI/QuestionPanel/VBox" unique_id=1837102723]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.05, 0.05, 0.08, 1)
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="HintLabel" type="Label" parent="UI/QuestionPanel/VBox" unique_id=1927949998]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.15, 0.15, 0.25, 1)
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+
+[node name="TimerLabel" type="Label" parent="UI/QuestionPanel/VBox" unique_id=1680230835]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.2, 0.2, 1)
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+
+[node name="FeedbackLabel" type="Label" parent="UI" unique_id=1741052984]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = 60.0
+offset_right = 300.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressBar" type="HBoxContainer" parent="UI" unique_id=1635375930]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = -60.0
+offset_right = -80.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="UI/ProgressBar" unique_id=1249699362]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.8, 0.9, 1)
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 14
+text = "0 / 12"
+
+[node name="BarBG" type="ColorRect" parent="UI/ProgressBar" unique_id=294007354]
+custom_minimum_size = Vector2(300, 16)
+layout_mode = 2
+color = Color(0.15, 0.15, 0.2, 1)
+
+[node name="BarFill" type="ColorRect" parent="UI/ProgressBar/BarBG" unique_id=1123171776]
+layout_mode = 0
+offset_bottom = 34.0
+color = Color(0.133, 0.773, 0.369, 1)
+
+[node name="DoubtPrompt" type="Label" parent="UI" unique_id=748658480]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = 110.0
+offset_right = 180.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0.2, 1)
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 16
+text = "Press D to DOUBT the AI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DoubtBarBG" type="ColorRect" parent="UI" unique_id=2074438767]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = 148.0
+offset_right = 120.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15, 0.15, 0.2, 1)
+
+[node name="DoubtBarFill" type="ColorRect" parent="UI" unique_id=148444888]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = 148.0
+offset_right = 120.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 0.2, 1)
+
+[node name="SfxCorrect" type="AudioStreamPlayer" parent="." unique_id=1735945004]
+stream = ExtResource("9")
+
+[node name="SfxIncorrect" type="AudioStreamPlayer" parent="." unique_id=128539616]
+stream = ExtResource("10")
+
+[node name="Laser" type="Line2D" parent="." unique_id=1850527769]
+visible = false
+width = 4.0
+default_color = Color(1, 0.15, 0.15, 1)
+
+[node name="SfxLaser" type="AudioStreamPlayer" parent="." unique_id=1749383677]
+stream = ExtResource("11")
+
+[node name="OstPhase2" type="AudioStreamPlayer" parent="." unique_id=156359509]
+stream = ExtResource("12")
+autoplay = true
+
+[node name="SfxStoneFall" type="AudioStreamPlayer" parent="." unique_id=1970932030]
+stream = ExtResource("13")
+
+[node name="SfxHeadShake" type="AudioStreamPlayer" parent="." unique_id=1305066650]
+stream = ExtResource("14")
+
+[node name="SfxPowerDown" type="AudioStreamPlayer" parent="." unique_id=353242861]
+stream = ExtResource("15")
+
+[node name="OstPhase3" type="AudioStreamPlayer" parent="." unique_id=465995313]
+stream = ExtResource("16")
+volume_db = -5.0
+
+[node name="SfxBreach" type="AudioStreamPlayer" parent="." unique_id=81311213]
+stream = ExtResource("17")

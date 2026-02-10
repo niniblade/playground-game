@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cthyem5ke46ia"
+path="res://.godot/imported/Danger Escape.ogg-fdf535fed725f8c0ca8b1b195aef8976.oggvorbisstr"
+
+[deps]
+
+source_file="res://sound effects/Danger Escape.ogg"
+dest_files=["res://.godot/imported/Danger Escape.ogg-fdf535fed725f8c0ca8b1b195aef8976.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

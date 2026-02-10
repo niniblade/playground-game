@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://fq5tcl45kgii"
+path="res://.godot/imported/STONE FALLING sound effect - SFX.mp3-c6f1e6e0d9669a1195f3f4c4589e0a7d.mp3str"
+
+[deps]
+
+source_file="res://sound effects/STONE FALLING sound effect - SFX.mp3"
+dest_files=["res://.godot/imported/STONE FALLING sound effect - SFX.mp3-c6f1e6e0d9669a1195f3f4c4589e0a7d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
